@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 150" width="800" height="150" role="img" aria-labelledby="t">
+<title id="t">SDKs and frontends</title>
+<style>@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1.5" y="1.5" width="797" height="147" rx="22" fill="#ffffff" stroke="#d3d9e2" stroke-width="3"/><polygon points="75.0,25.0 118.3,50.0 118.3,100.0 75.0,125.0 31.7,100.0 31.7,50.0" fill="#0b0d12"/><path d="M65 59L51 75l14 16M85 59l14 16-14 16" fill="none" stroke="#c8f53c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"><text x="150" y="68" font-size="34" fill="#0b0d12" font-weight="700">SDKs and frontends</text><text x="150" y="108" font-size="25" fill="#4a5465" >TypeScript, Node.js and React</text><rect x="672" y="20" width="106" height="34" rx="17" fill="none" stroke="#3b6b00" stroke-width="2"/><text x="725" y="44" font-size="19" fill="#3b6b00" text-anchor="middle" font-weight="600">using</text></g>
+</svg>
